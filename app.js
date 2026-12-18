@@ -21,7 +21,7 @@ if (year) year.textContent = new Date().getFullYear();
 // Ganti nomor di bawah dengan nomor WhatsApp aktif.
 // Format: kode negara + nomor, tanpa tanda +, spasi, atau strip.
 // Contoh Indonesia: 6281234567890
-const WHATSAPP_NUMBER = "";
+const WHATSAPP_NUMBER = "6287836301203";
 
 const contactButton = document.getElementById("contactButton");
 if (contactButton && WHATSAPP_NUMBER) {
