@@ -1,67 +1,39 @@
-Zed Dev Link Hub
+# Zed Dev Link Hub
 
-Official Link Hub of Zed Dev
+Official landing page for **Zed Dev**, an independent Digital Service Studio.
 
-A centralized digital hub for Zed Dev's projects, services, portfolio, and community.
+**Tagline:** Build. Develop. Connect.
 
-About
+## Files
 
-Zed Dev is a Digital Service Studio focused on building digital solutions, web applications, database systems, and community platforms.
+- `index.html` - page structure and content
+- `style.css` - responsive styling
+- `app.js` - mobile navigation, reveal animation, and contact link
+- `Assets/` - optional assets such as favicon
 
-This repository contains the source code for the official Zed Dev Link Hub.
+## Setup
 
-Services
+1. Upload all files and folders to the root of your GitHub repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, choose **Deploy from a branch**.
+4. Select branch `main` and folder `/ (root)`.
+5. Press **Save** and wait for deployment.
 
-- Website Development
-- Web Application Development
-- Database & Backend Solutions
-- Discord Server Setup
-- Discord Bot Development
-- PWA Development
-- Website Maintenance & Technical Support
+## Configure WhatsApp
 
-Projects
+Open `app.js` and set `WHATSAPP_NUMBER` to your number using international format without `+`, spaces, or hyphens.
 
-Project| Description
-AlcaitHub| Community & Gaming Platform
-Monster Hunter Database| Gaming Information Database
-Velocity Customs| Workshop Management Application
+Example:
+```js
+const WHATSAPP_NUMBER = "6281234567890";
+```
 
-Technologies
+## Projects
 
-- HTML5
-- CSS3
-- JavaScript
-- GitHub Pages
+- [AlcaitHub](https://firdacaptionore-star.github.io/AlcaitHub/)
+- Velocity Customs (private project)
+- Monster Hunter Database (in development)
 
-Features
+## License
 
-- Responsive design
-- Mobile-friendly interface
-- Project directory
-- Service catalog
-- Social media links
-- Direct contact links
-
-Deployment
-
-This project is designed to be hosted using GitHub Pages.
-
-1. Open repository Settings.
-2. Navigate to Pages.
-3. Select Deploy from a branch.
-4. Choose the "main" branch.
-5. Select the "/ (root)" directory.
-6. Save and wait for deployment.
-
-License
-
-This project is licensed under the MIT License. See the "LICENSE" (LICENSE) file for details.
-
-Credits
-
-Developed by Zed Dev
-
-Build. Develop. Connect.
-
-© 2026 Zed Dev. All rights reserved.
+MIT License. See `LICENSE`.

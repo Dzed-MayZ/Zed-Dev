@@ -1,330 +1,116 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#09090f">
-  <meta name="description" content="Zed Dev - Digital Service Studio. Website development, database, web application, Discord server and bot development.">
+  <meta name="description" content="Zed Dev - Digital Service Studio. Build. Develop. Connect.">
   <title>Zed Dev | Digital Service Studio</title>
-  <link rel="icon" href="Assets/favicon.png">
-  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
 
-  <header class="navbar">
-    <a href="#home" class="brand">
-      <span class="brand-icon">Z</span>
-      <span>ZED<span class="purple">DEV</span></span>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Zed Dev home">
+      <span class="brand-mark">Z</span><span>ZED<span class="accent">DEV</span></span>
     </a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
-
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav" id="mainNav">
       <a href="#home">Home</a>
       <a href="#services">Services</a>
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
-      <a href="#contact" class="nav-contact">Contact Us ↗</a>
+      <a class="nav-contact" href="#contact">Contact Us <span>↗</span></a>
     </nav>
   </header>
 
   <main>
     <section class="hero section" id="home">
-      <div class="hero-content reveal">
-        <div class="status">
-          <span class="status-dot"></span>
-          DIGITAL SERVICE STUDIO
-        </div>
-
-        <h1>
-          Turning Ideas Into
-          <span class="gradient-text">Digital Solutions.</span>
-        </h1>
-
-        <p class="hero-description">
-          We build websites, web applications, database systems
-          and digital solutions to help your ideas grow.
-        </p>
-
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span> DIGITAL SERVICE STUDIO</div>
+        <h1>Turning Ideas Into <span class="gradient-text">Digital Solutions.</span></h1>
+        <p class="hero-description">We build modern websites, web applications, backend systems, and digital experiences that help ideas grow.</p>
         <div class="hero-actions">
-          <a href="#services" class="btn btn-primary">Explore Services ↗</a>
-          <a href="#projects" class="btn btn-outline">Our Projects</a>
+          <a class="button button-primary" href="#contact">Start a Project <span>↗</span></a>
+          <a class="button button-ghost" href="#projects">Explore Projects</a>
         </div>
-
-        <div class="hero-note">
-          <span>✦</span> Build. Develop. Connect.
-        </div>
+        <div class="hero-note"><span class="note-line"></span> Build. Develop. Connect.</div>
       </div>
-
       <div class="hero-visual reveal">
-        <div class="visual-glow"></div>
-        <div class="code-card">
-          <div class="window-bar">
-            <div class="window-dots"><i></i><i></i><i></i></div>
-            <span>zeddev.config</span>
-          </div>
+        <div class="code-window">
+          <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><span>zeddev.config</span><span class="window-lock">●</span></div>
           <div class="code-content">
-            <p><span class="code-purple">const</span> studio = {</p>
-            <p class="indent">name: <span class="code-green">"Zed Dev"</span>,</p>
-            <p class="indent">type: <span class="code-green">"Digital Studio"</span>,</p>
-            <p class="indent">services: [</p>
-            <p class="indent double">"Web Development",</p>
-            <p class="indent double">"Database Systems",</p>
-            <p class="indent double">"Discord Solutions"</p>
-            <p class="indent">],</p>
-            <p class="indent">status: <span class="code-green">"Building..."</span></p>
-            <p>};</p>
-            <div class="code-cursor"></div>
+            <div><span class="line-number">01</span><span class="code-purple">const</span> <span class="code-blue">studio</span> = {</div>
+            <div><span class="line-number">02</span>&nbsp;&nbsp;name: <span class="code-green">"Zed Dev"</span>,</div>
+            <div><span class="line-number">03</span>&nbsp;&nbsp;focus: [</div>
+            <div><span class="line-number">04</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Web Development"</span>,</div>
+            <div><span class="line-number">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Backend Solutions"</span>,</div>
+            <div><span class="line-number">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-green">"Digital Products"</span></div>
+            <div><span class="line-number">07</span>&nbsp;&nbsp;],</div>
+            <div><span class="line-number">08</span>&nbsp;&nbsp;status: <span class="code-green">"Ready to build"</span></div>
+            <div><span class="line-number">09</span>};</div>
+            <div class="code-cursor"><span class="line-number">10</span><span class="cursor"></span></div>
           </div>
-          <div class="code-footer">
-            <span>● SYSTEM ONLINE</span>
-            <span>V1.0</span>
-          </div>
+          <div class="window-footer"><span><i class="footer-dot"></i> SYSTEM ONLINE</span><span>UTF-8&nbsp;&nbsp; JavaScript</span></div>
         </div>
-        <div class="floating-tag tag-one">✦ Web Development</div>
-        <div class="floating-tag tag-two">⌘ Database Solutions</div>
+        <div class="floating-chip chip-top"><span>✦</span> Creative Development</div>
+        <div class="floating-chip chip-bottom"><span class="chip-icon">⌘</span> Built for your ideas</div>
       </div>
     </section>
 
     <section class="stats section reveal">
-      <div class="stat">
-        <strong>06+</strong>
-        <span>Service Categories</span>
-      </div>
-      <div class="stat">
-        <strong>Web</strong>
-        <span>Digital Development</span>
-      </div>
-      <div class="stat">
-        <strong>Custom</strong>
-        <span>Tailored Solutions</span>
-      </div>
+      <div><strong>06<span>+</span></strong><small>Service Categories</small></div>
+      <div><strong>Web</strong><small>Development Focus</small></div>
+      <div><strong>Custom</strong><small>Made to Your Needs</small></div>
     </section>
 
-    <section class="section services" id="services">
-      <div class="section-heading reveal">
-        <span class="eyebrow">WHAT WE OFFER</span>
-        <h2>Our <span class="gradient-text">Services</span></h2>
-        <p>Digital services designed to support your projects and business.</p>
-      </div>
-
+    <section class="section content-section" id="services">
+      <div class="section-heading reveal"><div><div class="eyebrow">WHAT WE DO</div><h2>Services built around <span class="gradient-text">your needs.</span></h2></div><p>From a simple online presence to a custom digital system, we help turn concepts into working products.</p></div>
       <div class="service-grid">
-        <article class="service-card reveal">
-          <div class="service-icon">⌘</div>
-          <span class="card-number">01</span>
-          <h3>Website Development</h3>
-          <p>Modern, responsive websites for businesses, communities and personal brands.</p>
-          <ul>
-            <li>Landing Page</li>
-            <li>Company Profile</li>
-            <li>Portfolio Website</li>
-          </ul>
-          <a href="#contact">Discuss Project ↗</a>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-icon">▦</div>
-          <span class="card-number">02</span>
-          <h3>Database & Backend</h3>
-          <p>Structured database systems and backend integration for your application.</p>
-          <ul>
-            <li>SQL & Supabase</li>
-            <li>Authentication</li>
-            <li>CRUD & Admin Panel</li>
-          </ul>
-          <a href="#contact">Discuss Project ↗</a>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-icon">◈</div>
-          <span class="card-number">03</span>
-          <h3>Web Application</h3>
-          <p>Interactive web-based systems built around your specific requirements.</p>
-          <ul>
-            <li>Management Systems</li>
-            <li>Community Platforms</li>
-            <li>Progressive Web Apps</li>
-          </ul>
-          <a href="#contact">Discuss Project ↗</a>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-icon">◉</div>
-          <span class="card-number">04</span>
-          <h3>Discord Server Setup</h3>
-          <p>Organized Discord communities with structured roles and permissions.</p>
-          <ul>
-            <li>Server Configuration</li>
-            <li>Roles & Permissions</li>
-            <li>Channel Organization</li>
-          </ul>
-          <a href="#contact">Discuss Project ↗</a>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-icon">⚙</div>
-          <span class="card-number">05</span>
-          <h3>Discord Bot Development</h3>
-          <p>Custom automation and utility bots for your Discord community.</p>
-          <ul>
-            <li>Moderation Bot</li>
-            <li>Ticket System</li>
-            <li>Custom Commands</li>
-          </ul>
-          <a href="#contact">Discuss Project ↗</a>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-icon">↻</div>
-          <span class="card-number">06</span>
-          <h3>Maintenance & Support</h3>
-          <p>Technical assistance to keep your digital products working properly.</p>
-          <ul>
-            <li>Bug Fixing</li>
-            <li>Feature Updates</li>
-            <li>Technical Support</li>
-          </ul>
-          <a href="#contact">Discuss Project ↗</a>
-        </article>
+        <article class="service-card reveal"><div class="service-icon">⌘</div><h3>Website Development</h3><p>Responsive, modern websites designed to present your brand and reach your audience.</p><span class="card-index">01 / WEB</span></article>
+        <article class="service-card reveal"><div class="service-icon">▤</div><h3>Database & Backend</h3><p>Reliable data structures, authentication, APIs, and backend integrations.</p><span class="card-index">02 / SYSTEM</span></article>
+        <article class="service-card reveal"><div class="service-icon">▣</div><h3>Web Application</h3><p>Custom web apps, dashboards, and tools built around your workflow.</p><span class="card-index">03 / APP</span></article>
+        <article class="service-card reveal"><div class="service-icon">◈</div><h3>Discord Server Setup</h3><p>Organized community servers with roles, channels, permissions, and useful bots.</p><span class="card-index">04 / COMMUNITY</span></article>
+        <article class="service-card reveal"><div class="service-icon">⌁</div><h3>Discord Bot Development</h3><p>Custom bot features to automate tasks and improve your community experience.</p><span class="card-index">05 / AUTOMATION</span></article>
+        <article class="service-card reveal"><div class="service-icon">↻</div><h3>Maintenance & Support</h3><p>Updates, bug fixes, and technical support to keep your digital product running.</p><span class="card-index">06 / SUPPORT</span></article>
       </div>
     </section>
 
-    <section class="section projects" id="projects">
-      <div class="section-heading reveal">
-        <span class="eyebrow">SELECTED WORK</span>
-        <h2>Featured <span class="gradient-text">Projects</span></h2>
-        <p>A look at projects developed under the Zed Dev ecosystem.</p>
-      </div>
-
+    <section class="section content-section" id="projects">
+      <div class="section-heading reveal"><div><div class="eyebrow">SELECTED WORK</div><h2>Projects & <span class="gradient-text">experiments.</span></h2></div><p>A look at projects and products being developed under the Zed Dev ecosystem.</p></div>
       <div class="project-grid">
-        <article class="project-card reveal">
-          <div class="project-preview preview-alcait">
-            <div class="preview-label">COMMUNITY PLATFORM</div>
-            <div class="preview-title">ALCAIT<span>HUB</span></div>
-            <div class="preview-subtitle">Gaming & Community Portal</div>
-            <div class="preview-shapes">✦ ◈ ✧</div>
-          </div>
-          <div class="project-info">
-            <div>
-              <span class="project-type">WEB APPLICATION</span>
-              <h3>AlcaitHub</h3>
-              <p>Community platform and gaming database portal.</p>
-            </div>
-            <a href="https://firdacaptionore-star.github.io/AlcaitHub/" target="_blank" rel="noopener noreferrer" aria-label="Buka AlcaitHub">↗</a>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-preview preview-velocity">
-            <div class="preview-label">MANAGEMENT SYSTEM</div>
-            <div class="preview-title">VELOCITY</div>
-            <div class="preview-subtitle">Customs Management</div>
-            <div class="preview-shapes">⚙ ◈ ⚙</div>
-          </div>
-          <div class="project-info">
-            <div>
-              <span class="project-type">WEB APPLICATION</span>
-              <h3>Velocity Customs</h3>
-              <p>Workshop operations and employee management concept.</p>
-            </div>
-            <span class="project-status">PRIVATE PROJECT</span>
-          </div>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-preview preview-monster">
-            <div class="preview-label">GAMING DATABASE</div>
-            <div class="preview-title">MONSTER HUNTER</div>
-            <div class="preview-subtitle">Old Generation Database</div>
-            <div class="preview-shapes">⚔ ◈ ⚔</div>
-          </div>
-          <div class="project-info">
-            <div>
-              <span class="project-type">DATABASE PROJECT</span>
-              <h3>MH Database</h3>
-              <p>Gaming information database for classic Monster Hunter titles.</p>
-            </div>
-            <span class="project-status">IN DEVELOPMENT</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section about" id="about">
-      <div class="about-panel reveal">
-        <div class="about-content">
-          <span class="eyebrow">ABOUT ZED DEV</span>
-          <h2>Technology should turn ideas into <span class="gradient-text">reality.</span></h2>
-          <p>
-            Zed Dev is an independent digital development studio focused on
-            building websites, applications, database systems and community tools.
-            Every project starts with an idea and grows through development.
-          </p>
-          <a href="#contact" class="btn btn-primary">Let's Work Together ↗</a>
-        </div>
-        <div class="about-mark">
-          <div class="big-mark">Z<span>D</span></div>
-          <span>BUILD. DEVELOP. CONNECT.</span>
-        </div>
-      </div>
-    </section>
-
-    <section class="section tech-section">
-      <div class="section-heading reveal">
-        <span class="eyebrow">OUR TOOLKIT</span>
-        <h2>Technology <span class="gradient-text">Stack</span></h2>
-        <p>Tools and technologies used across our development workflow.</p>
-      </div>
-      <div class="tech-list reveal">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>JavaScript</span>
-        <span>Supabase</span>
-        <span>PostgreSQL</span>
-        <span>GitHub</span>
-        <span>Discord API</span>
-      </div>
-    </section>
-
-    <section class="section contact" id="contact">
-      <div class="contact-box reveal">
-        <span class="eyebrow">HAVE A PROJECT IN MIND?</span>
-        <h2>Let's build something <span class="gradient-text">great.</span></h2>
-        <p>Tell us about your idea. Let's find the right digital solution for it.</p>
-        <a href="https://wa.me/62XXXXXXXXXX" class="btn btn-primary" id="whatsappLink">
-          Contact via WhatsApp ↗
+        <a class="project-card project-main reveal" href="https://firdacaptionore-star.github.io/AlcaitHub/" target="_blank" rel="noopener">
+          <div class="project-art alcait-art"><div class="art-orbit"></div><div class="art-word">ALCAIT<span>HUB</span></div><small>COMMUNITY • DATABASE • TOOLS</small></div>
+          <div class="project-info"><div><span class="project-type">COMMUNITY PLATFORM</span><h3>AlcaitHub</h3><p>A community platform and gaming database hub.</p></div><span class="project-arrow">↗</span></div>
         </a>
-        <small>Replace the WhatsApp number with your active business number.</small>
+        <article class="project-card reveal">
+          <div class="project-art velocity-art"><div class="velocity-logo">VELOCITY<span>CUSTOMS</span></div><small>WORKSHOP MANAGEMENT SYSTEM</small></div>
+          <div class="project-info"><div><span class="project-type">WEB APPLICATION</span><h3>Velocity Customs</h3><p>A workshop management and payroll system.</p><span class="project-status">Private project</span></div><span class="project-arrow">↗</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-art monster-art"><div class="monster-symbol">✧</div><div class="monster-title">MH DATABASE</div><small>OLD GENERATION MONSTER HUNTER</small></div>
+          <div class="project-info"><div><span class="project-type">DATA PROJECT</span><h3>Monster Hunter Database</h3><p>A multi-game reference database in development.</p><span class="project-status">In development</span></div><span class="project-arrow">↗</span></div>
+        </article>
       </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-panel reveal"><div class="about-symbol">Z<span>.</span></div><div class="about-copy"><div class="eyebrow">ABOUT ZED DEV</div><h2>Small studio. <span class="gradient-text">Big ideas.</span></h2><p>Zed Dev is an independent digital service studio focused on building useful, accessible, and thoughtfully designed digital solutions. We combine development, problem-solving, and creativity to bring ideas to life.</p><div class="tech-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Supabase</span><span>PostgreSQL</span><span>GitHub</span><span>Discord API</span></div></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-box reveal"><div class="eyebrow">HAVE A PROJECT IN MIND?</div><h2>Let's build something <span class="gradient-text">useful.</span></h2><p>Tell us what you're planning. Let's turn your idea into a digital solution.</p><a class="button button-primary" id="contactButton" href="https://wa.me/62XXXXXXXXXX" target="_blank" rel="noopener">Contact Zed Dev <span>↗</span></a><small>Powered by Dzed</small></div>
     </section>
   </main>
 
-  <footer class="footer">
-    <a href="#home" class="brand">
-      <span class="brand-icon">Z</span>
-      <span>ZED<span class="purple">DEV</span></span>
-    </a>
-    <p>Build. Develop. Connect.</p>
-    <div class="footer-links">
-      <a href="https://github.com/firdacaptionore-star" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://firdacaptionore-star.github.io/AlcaitHub/" target="_blank" rel="noopener noreferrer">AlcaitHub</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <div class="copyright">
-      © <span id="year"></span> Zed Dev. All rights reserved.
-      <br>Powered by Dzed.
-    </div>
-  </footer>
-
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">Z</span><span>ZED<span class="accent">DEV</span></span></a><p>Build. Develop. Connect.</p><div class="footer-links"><a href="https://github.com/firdacaptionore-star" target="_blank" rel="noopener">GitHub ↗</a><a href="https://firdacaptionore-star.github.io/AlcaitHub/" target="_blank" rel="noopener">AlcaitHub ↗</a></div><small>© <span id="year"></span> Zed Dev. All rights reserved.</small></footer>
   <script src="app.js"></script>
 </body>
 </html>
