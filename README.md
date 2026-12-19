@@ -9,7 +9,7 @@ Official landing page for **Zed Dev**, an independent Digital Service Studio.
 - `index.html` - page structure and content
 - `style.css` - responsive styling
 - `app.js` - mobile navigation, reveal animation, and contact link
-- `Assets/` - optional assets such as favicon
+- `Assets/` - logo mark (`zedev-mark.svg`) and favicon
 
 ## Setup
 
@@ -30,7 +30,7 @@ const WHATSAPP_NUMBER = "6281234567890";
 
 ## Projects
 
-- [AlcaitHub](https://firdacaptionore-star.github.io/AlcaitHub/)
+- [AlcaitHub](https://dzed-mayz.github.io/AlcaitHub/)
 - Velocity Customs (private project)
 - Monster Hunter Database (in development)
 
