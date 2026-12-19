@@ -44,3 +44,17 @@ if ("IntersectionObserver" in window) {
 } else {
   revealItems.forEach((item) => item.classList.add("visible"));
 }
+
+// Logo asli (opsional): taruh file di Assets/partners/<nama>.svg atau .png
+document.querySelectorAll("img[data-logo]").forEach((img) => {
+  const base = img.dataset.logo;
+  const box = img.parentElement;
+  const tries = [base + ".svg", base + ".png"];
+  const next = () => {
+    const src = tries.shift();
+    if (src) img.src = src;
+  };
+  img.addEventListener("load", () => box.classList.add("has-logo"));
+  img.addEventListener("error", next);
+  next();
+});
